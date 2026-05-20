@@ -1,0 +1,87 @@
+/* Import font tech/aesthetic agar lebih otentik */
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap');
+
+/* Styling keseluruhan halaman - Latar belakang gelap Cyberpunk */
+body {
+  font-family: 'Space Mono', monospace; /* Font tech tapi rapi */
+  /* Latar gelap pekat, bukan hitam murni tapi ungu malam */
+  background: radial-gradient(circle, #2d004b 0%, #05050b 100%);
+  color: #e0e6ed;
+  min-height: 100vh;
+  margin: 0;
+  display: flex; /* Centered layout (Aesthetic) */
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Container utama - Kotak Kaca Neon (Symmetrical Aesthetic) */
+.card {
+  width: 100%;
+  max-width: 500px;
+  /* Dark Glassmorphism (Kaca Gelap Buram) */
+  background: rgba(10, 10, 20, 0.7);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  padding: 30px;
+  border-radius: 20px; /* Sudut sangat membulat (Aesthetic) */
+  text-align: center;
+  
+  /* NEON BORDER (Cyberpunk Neon) */
+  /* Split glow: Kiri Cyan, Kanan Magenta */
+  border: 1px solid #0ff; /* Base border */
+  box-shadow: 
+    0 0 15px rgba(0, 255, 255, 0.6), /* Cyan Outer Glow */
+    inset 0 0 10px rgba(0, 255, 255, 0.2); /* Cyan Inner Glow */
+}
+
+/* Header utama - Teks Neon Pink/Magenta */
+h1 {
+  color: #ff00ff; /* Magenta Pink Neon */
+  font-size: 2.1rem;
+  text-transform: uppercase; /* Kapital untuk kesan tegas */
+  letter-spacing: 2px;
+  margin-top: 0;
+  margin-bottom: 10px;
+  /* Efek cahaya neon pink */
+  text-shadow: 
+    0 0 5px #ff00ff, 
+    0 0 10px #ff00ff, 
+    0 0 20px #ff00ff;
+}
+
+/* Paragraf - Teks Cyan Terang */
+p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #a3f7ff; /* Biru Cyan terang ala cyber */
+  text-shadow: 0 0 3px rgba(163, 247, 255, 0.6);
+  margin-bottom: 25px;
+}
+
+/* Garis pemisah - Glowing Line */
+hr {
+  border: none;
+  height: 2px;
+  /* Gradasi garis yang bercahaya */
+  background-color: #0ff; /* Cyan base */
+  box-shadow: 0 0 10px #0ff, 0 0 15px #0ff;
+  margin: 25px 0;
+}
+
+/* Greeting - Elegan tapi Cybernetic Kapsul */
+small {
+  display: inline-block;
+  font-style: italic;
+  color: #fff; /* Putih terang */
+  /* NEON KUNING/CYAN KAPSUL BORDER */
+  border: 1px solid #ffeb3b; /* Kuning Neon */
+  background: rgba(255, 255, 255, 0.05);
+  padding: 5px 15px;
+  border-radius: 15px; /* Aesthetic capsule */
+  font-size: 1rem;
+  letter-spacing: 1px;
+  /* Subtle yellow glow */
+  box-shadow: 0 0 8px rgba(255, 235, 59, 0.7);
+  text-shadow: 0 0 3px #ffeb3b;
+}
